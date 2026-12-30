@@ -1,5 +1,10 @@
 # GML Hub
 
+
+## Live demo
+
+https://gmlhub-showcase.netlify.app — log in with username `demo`, password `demo1234`.
+
 An internal email-operations toolkit I built with AI assistance and that my team
 used daily at Traffic Loop. It brings the repetitive jobs of running
 high-volume email infrastructure — cleaning bounced domains, checking PowerMTA
